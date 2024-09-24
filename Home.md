@@ -1,1 +1,1 @@
-Welcome to the embedded wiki!
+임베디드 강의 정리
