@@ -415,7 +415,7 @@ led = LED(21) # LED 핀 OUTPUT 지정: GPIO 21
 switch = Button(20) # 스위치 핀 INPUT 지정: GPIO 20
 pulldown = LED(16) # 풀다운 핀 OUTPUT 지정: GPIO 16
 
-# 무한반복
+#무한반복
 while True:
 	pulldown.off() # 풀다운 '0' 유지
 	sleep(0.5) # 0.5초 딜레이
