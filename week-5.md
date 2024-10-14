@@ -378,7 +378,7 @@ import adafruit_dht
 <li>
 <p>실행</p>
 <p>‘Deploy’ 클릭.</p>
-[실습 영상](https://drive.google.com/file/d/1BBH1ZFsvQcZLW6_s5DDxkDwgwrfVTir1/view?usp=sharing)
+<p><a href="https://drive.google.com/file/d/1BBH1ZFsvQcZLW6_s5DDxkDwgwrfVTir1/view?usp=sharing">실습 영상</a></p>
 </li>
 </ol>
 <!-- notionvc: 7a624636-f233-4220-b157-02be2bc8ce4c -->
