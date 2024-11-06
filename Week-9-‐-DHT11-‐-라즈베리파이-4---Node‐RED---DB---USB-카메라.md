@@ -37,7 +37,7 @@ Node-RED를 실행한 후 아래의 팔레트들을 ‘install’ 한다.
 
 위에서 ‘usbcamera’ 패키지를 설치한 방법처럼 설치할 수 도 있다.
 
-- **node-red-contrib-usbcamera**
+## - **node-red-contrib-usbcamera**
     
     ![image](https://github.com/user-attachments/assets/88e28bf2-d280-4ec5-8598-594ac216c206)
     
@@ -51,7 +51,7 @@ Node-RED를 실행한 후 아래의 팔레트들을 ‘install’ 한다.
     ![image](https://github.com/user-attachments/assets/2f7cdd9f-19c4-48eb-9eb0-2bec9264df59)
     
 
-- **node-red-contrib-image-output**
+## - **node-red-contrib-image-output**
     
     ![image](https://github.com/user-attachments/assets/e9c1128d-a728-489e-b837-8b7619577475)
     
@@ -69,7 +69,7 @@ Node-RED를 실행한 후 아래의 팔레트들을 ‘install’ 한다.
             - **Jimp 객체**: Jimp 라이브러리로 생성된 이미지 객체
             - **이미지 URL**: 이미지의 URL
 
-- **node-red-node-base64**
+## - **node-red-node-base64**
     
     ![image](https://github.com/user-attachments/assets/8061edb9-3fe3-44f1-a483-7011b75e9a16)
     
