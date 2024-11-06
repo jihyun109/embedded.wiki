@@ -50,6 +50,8 @@ Node-RED를 실행한 후 아래의 팔레트들을 ‘install’ 한다.
     ![image](https://github.com/user-attachments/assets/2f7cdd9f-19c4-48eb-9eb0-2bec9264df59)
     
 
+
+
 - **node-red-contrib-image-output**
 
     ![image](https://github.com/user-attachments/assets/e9c1128d-a728-489e-b837-8b7619577475)
