@@ -5,7 +5,7 @@ Node-RED를 사용해 USB 카메라를 연결하고 대시보드에 이미지 �
 
 week8에서는 node-RED에서 DHT11 센서를 사용해 온도와 습도를 입력받고 대시보드에 나타냈다.
 
-- 실습 결과
+- week 8 실습 결과
     
     ![image](https://github.com/user-attachments/assets/777d12a6-5649-464a-90db-1b39975edf2c )
     
