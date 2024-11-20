@@ -24,4 +24,4 @@
     - **맞춤형 및 예지 기반 서비스**: 사용자의 요구에 맞춘 지능화된 고부가 서비스 제공.
 
 # 1주차 팀 프로젝트 진행상황 보고서
-https://github.com/jihyun109/smart-waste-sorting/wiki/241120-project
+https://github.com/jihyun109/smart-waste-sorting/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9-%EB%B3%B4%EA%B3%A0%EC%84%9C
