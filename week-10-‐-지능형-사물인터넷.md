@@ -22,3 +22,6 @@
     - **디바이스에 AI 탑재**: 기존의 연결된 디바이스(Connected Device)가 진정한 스마트 디바이스(Smart Connected Device)로 진화.
     - **사용자 친화적 인터페이스 제공**: 사용자가 디바이스를 더 쉽게 사용할 수 있도록 변화.
     - **맞춤형 및 예지 기반 서비스**: 사용자의 요구에 맞춘 지능화된 고부가 서비스 제공.
+
+# 1주차 팀 프로젝트 진행상황 보고서
+https://github.com/jihyun109/smart-waste-sorting/wiki/241120-project
